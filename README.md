@@ -137,6 +137,7 @@ console.log(result.paymentResult);
 
 * [`initialize(...)`](#initialize)
 * [`handleURLCallback(...)`](#handleurlcallback)
+* [`getPluginVersion()`](#getpluginversion)
 * [Interfaces](#interfaces)
 
 </docgen-index>
@@ -168,6 +169,21 @@ iOS Only
 | Param      | Type                                                                          |
 | ---------- | ----------------------------------------------------------------------------- |
 | **`opts`** | <code><a href="#stripeurlhandlingoptions">StripeURLHandlingOptions</a></code> |
+
+--------------------
+
+
+### getPluginVersion()
+
+```typescript
+getPluginVersion() => Promise<{ version: string; }>
+```
+
+Get the native Capacitor plugin version.
+
+**Returns:** <code>Promise&lt;{ version: string; }&gt;</code>
+
+**Since:** 9.0.0
 
 --------------------
 
