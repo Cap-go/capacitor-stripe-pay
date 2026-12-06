@@ -413,4 +413,8 @@ export class StripeWeb extends WebPlugin implements StripePlugin {
       });
     });
   }
+
+  async getPluginVersion(): Promise<{ version: string }> {
+    return { version: 'web' };
+  }
 }

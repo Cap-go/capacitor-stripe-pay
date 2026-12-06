@@ -22,6 +22,7 @@ import com.stripe.android.paymentsheet.model.PaymentOption
 
 @CapacitorPlugin(name = "Stripe")
 class StripePlugin : Plugin() {
+    private val pluginVersion = "9.0.0"
     private var publishableKey: String? = null
     private var pendingPaymentSheetCall: PluginCall? = null
     private var pendingPaymentFlowCall: PluginCall? = null
@@ -202,6 +203,13 @@ class StripePlugin : Plugin() {
         pendingGooglePayCall = call
 
         googlePayExecutor.presentGooglePay(call)
+    }
+
+    @PluginMethod
+    fun getPluginVersion(call: PluginCall) {
+        val ret = JSObject()
+        ret.put("version", pluginVersion)
+        call.resolve(ret)
     }
 
     companion object {

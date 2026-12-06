@@ -8,6 +8,7 @@ public class StripePlugin: CAPPlugin, CAPBridgedPlugin {
     var publishableKey: String = ""
     public let identifier = "StripePlugin"
     public let jsName = "Stripe"
+    private let pluginVersion: String = "9.0.0"
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "initialize", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "handleURLCallback", returnType: CAPPluginReturnPromise),
@@ -22,7 +23,8 @@ public class StripePlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "updateApplePaySheet", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "isGooglePayAvailable", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "createGooglePay", returnType: CAPPluginReturnPromise),
-        CAPPluginMethod(name: "presentGooglePay", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "presentGooglePay", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "getPluginVersion", returnType: CAPPluginReturnPromise)
     ]
     private let paymentSheetExecutor = PaymentSheetExecutor()
     private let paymentFlowExecutor = PaymentFlowExecutor()
@@ -124,6 +126,10 @@ public class StripePlugin: CAPPlugin, CAPBridgedPlugin {
 
     @objc func presentGooglePay(_ call: CAPPluginCall) {
         call.unavailable("Not implemented on iOS.")
+    }
+
+    @objc func getPluginVersion(_ call: CAPPluginCall) {
+        call.resolve(["version": self.pluginVersion])
     }
 
     func getRootVC() -> UIViewController? {
