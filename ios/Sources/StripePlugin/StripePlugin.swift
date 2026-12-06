@@ -8,7 +8,7 @@ public class StripePlugin: CAPPlugin, CAPBridgedPlugin {
     var publishableKey: String = ""
     public let identifier = "StripePlugin"
     public let jsName = "Stripe"
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.1.0"
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "initialize", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "handleURLCallback", returnType: CAPPluginReturnPromise),

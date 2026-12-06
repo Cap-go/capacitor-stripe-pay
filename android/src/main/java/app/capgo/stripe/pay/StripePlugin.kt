@@ -22,7 +22,7 @@ import com.stripe.android.paymentsheet.model.PaymentOption
 
 @CapacitorPlugin(name = "Stripe")
 class StripePlugin : Plugin() {
-    private val pluginVersion = "9.0.0"
+    private val pluginVersion = "9.1.0"
     private var publishableKey: String? = null
     private var pendingPaymentSheetCall: PluginCall? = null
     private var pendingPaymentFlowCall: PluginCall? = null
