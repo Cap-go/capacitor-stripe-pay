@@ -133,6 +133,23 @@ console.log(result.paymentResult);
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-pay`](https://github.com/Cap-go/capacitor-pay) ([docs](https://capgo.app/docs/plugins/pay/)) — Focused alternative if you only need Triggering native Apple Pay (iOS) and Google Pay (Android) payment sheets. Processor-agnostic native Apple Pay & Google Pay (`isPayAvailable`/`requestPayment`) that works with any payment gateway (Adyen, Braintree, Square, Checkout.com, or custom backend) without bundling the Stripe SDK.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-stripe-terminal`](https://github.com/Cap-go/capacitor-stripe-terminal) ([docs](https://capgo.app/docs/plugins/stripe-terminal/)) — Stripe Terminal in-person payments via Bluetooth/USB card readers and Tap to Pay. Use for point-of-sale / in-person card readers alongside online checkout in `capacitor-stripe-pay`.
+- [`@capgo/capacitor-stripe-identity`](https://github.com/Cap-go/capacitor-stripe-identity) ([docs](https://capgo.app/docs/plugins/stripe-identity/)) — Stripe Identity document & selfie verification sheet. Stripe KYC verification sibling to `capacitor-stripe-pay`.
+- [`@capgo/native-purchases`](https://github.com/Cap-go/capacitor-native-purchases) ([docs](https://capgo.app/docs/plugins/native-purchases/)) — Apple StoreKit & Google Play Billing in-app purchases and subscriptions. Required for digital goods/subscriptions sold inside iOS & Android apps (whereas `capacitor-stripe-pay` and `capacitor-pay` are for physical goods & external services).
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`initialize(...)`](#initialize)
