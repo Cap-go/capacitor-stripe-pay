@@ -131,8 +131,6 @@ const result = await Stripe.presentPaymentSheet();
 console.log(result.paymentResult);
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -149,6 +147,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/native-purchases`](https://github.com/Cap-go/capacitor-native-purchases) ([docs](https://capgo.app/docs/plugins/native-purchases/)) — Apple StoreKit & Google Play Billing in-app purchases and subscriptions. Required for digital goods/subscriptions sold inside iOS & Android apps (whereas `capacitor-stripe-pay` and `capacitor-pay` are for physical goods & external services).
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
