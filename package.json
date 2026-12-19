@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-stripe-pay",
-  "version": "9.1.1",
+  "version": "9.1.2",
   "engines": {
     "node": ">=22.0.0"
   },
